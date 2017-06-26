@@ -12,7 +12,9 @@ The current list of available artifacts in Maven consists of:
 
 # Importing last version
 
-```<dependencies>
+## Maven
+```
+<dependencies>
     <dependency>
         <groupId>org.reveno</groupId>
         <artifactId>reveno-core</artifactId>
@@ -23,9 +25,13 @@ The current list of available artifacts in Maven consists of:
         <artifactId>reveno-cluster</artifactId>
         <version>1.23</version>
     </dependency>
-</dependencies>```
+</dependencies>
+```
 
-```dependencies {
+## Gradle
+```
+dependencies {
     compile 'org.reveno:reveno-core:1.23'
     compile 'org.reveno:reveno-cluster:1.23'
-}```
+}
+```
