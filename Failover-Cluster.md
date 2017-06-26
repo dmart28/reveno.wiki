@@ -41,10 +41,4 @@ Inside Reveno there are two possibly distinct cluster implementation parts resid
 
 You can pass your custom Cluster and ClusterBuffer implementations by implementing factory interface [ClusterProvider](http://javadoc.reveno.org/org/reveno/atp/clustering/core/buffer/ClusterProvider.html) and passing it to the ClusterEngine via constructor.
 
-# Support
 
-We know that although fully reliable transports are supported, NAK can't fill into somes comprehensive use cases or so, and it doesn't solve problems like "outrunning or lagging slave" and can cause additional number of leadership elections and syncs. But for now we have lack of resources to support anything else (despite we know that ideas), so, if you really need it, this sort of things can be done via private inquiry to [support@reveno.org](mailto:support@reveno.org) .
-
-As well we know that there are many things regarded clustering subject which are not covered here, so please don't hesitate to write your questions, problems, bugs to any of the available [sources](http://reveno.org/#contacts) .
-
-Also, our [examples page](https://github.com/dmart28/reveno/tree/master/examples) has some amount of covered use cases.
